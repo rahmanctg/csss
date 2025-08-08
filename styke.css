@@ -1,0 +1,39 @@
+body{
+    text-align: center;
+}
+h1{
+    font-size: 50px;
+}
+h1{
+    background-color:lightblue;
+}
+a{
+    font-size: 20px;
+}
+
+p{
+    font-size: 30px;
+}
+
+
+h4{
+    color: blueviolet;
+}
+a{
+    background-color: brown;color: beige;
+}
+#first{
+  background-color: black;  color: gray;
+}
+#second{
+  background-color: lightblue;  color: brown;
+}
+#third{
+  background-color:  yellowgreen;  color: blue;
+}
+#forth{
+  background-color: purple;  color: rgb(173, 173, 166);
+}
+#fifth{
+   background-color: aquamarine; color: rebeccapurple;
+}
